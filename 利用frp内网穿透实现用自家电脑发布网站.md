@@ -54,19 +54,33 @@ frp运行流程
 
 [common]
 bind_port = 7000
+
 dashboard_port = 7500
+
 dashboard_user = admin
+
 dashboard_pwd = 123123
+
 token = 123123
+
 vhost_http_port = 8000
+
 subdomain_host = example.com
+
 bind_port frps启动时要占用的端口
+
 dashboard_port frps启动后管理后台的端口
+
 dashboard_user frps启动后管理后台登录的用户名
+
 dashboard_pwd frps启动后管理后台登录的密码
+
 token frpc连接frps时要用到的令牌，如果不设置任何一个frpc都能连进来就不安全了
+
 vhost_http_port frps转发的内网服务的端口
+
 subdomain_host 你的域名
+
 然后启动 frps
 
 # 给frps附上可执行权限
